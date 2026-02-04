@@ -1,0 +1,82 @@
+[
+  {
+    "coin": "BTC",
+    "name": "Bitcoin",
+    "price": 73577.51089121102,
+    "market_cap": 1470403070851.9155,
+    "volume_24h": 65258521498.406296,
+    "percent_change_24h": -1.27914722
+  },
+  {
+    "coin": "ETH",
+    "name": "Ethereum",
+    "price": 2166.7944737157263,
+    "market_cap": 261518176724.58252,
+    "volume_24h": 48490747214.37775,
+    "percent_change_24h": -1.06595271
+  },
+  {
+    "coin": "USDT",
+    "name": "Tether USDt",
+    "price": 0.9980224756070006,
+    "market_cap": 185350832341.4148,
+    "volume_24h": 140067347834.0771,
+    "percent_change_24h": -0.07432638
+  },
+  {
+    "coin": "BNB",
+    "name": "BNB",
+    "price": 712.810256568329,
+    "market_cap": 97198672213.79588,
+    "volume_24h": 3157963021.5910025,
+    "percent_change_24h": -5.37639331
+  },
+  {
+    "coin": "XRP",
+    "name": "XRP",
+    "price": 1.542455335417459,
+    "market_cap": 93863394436.51678,
+    "volume_24h": 4245369531.8699656,
+    "percent_change_24h": -1.55705946
+  },
+  {
+    "coin": "USDC",
+    "name": "USDC",
+    "price": 0.9996546585019985,
+    "market_cap": 70646662818.75809,
+    "volume_24h": 20838360468.298725,
+    "percent_change_24h": -0.00811199
+  },
+  {
+    "coin": "SOL",
+    "name": "Solana",
+    "price": 93.611557506464,
+    "market_cap": 53035107642.962494,
+    "volume_24h": 7163658092.471137,
+    "percent_change_24h": -4.89584518
+  },
+  {
+    "coin": "TRX",
+    "name": "TRON",
+    "price": 0.2839469030216994,
+    "market_cap": 26894737288.03765,
+    "volume_24h": 805231039.3829279,
+    "percent_change_24h": 0.22728248
+  },
+  {
+    "coin": "DOGE",
+    "name": "Dogecoin",
+    "price": 0.10467207361000225,
+    "market_cap": 17648194476.171234,
+    "volume_24h": 1753685813.3732789,
+    "percent_change_24h": -0.60095176
+  },
+  {
+    "coin": "BCH",
+    "name": "Bitcoin Cash",
+    "price": 536.5801636520758,
+    "market_cap": 10726410183.145172,
+    "volume_24h": 601107317.6697956,
+    "percent_change_24h": 2.31620118
+  }
+]
