@@ -2,81 +2,81 @@
   {
     "coin": "BTC",
     "name": "Bitcoin",
-    "price": 73577.51089121102,
-    "market_cap": 1470403070851.9155,
-    "volume_24h": 65258521498.406296,
-    "percent_change_24h": -1.27914722
+    "price": 69344.94770518024,
+    "market_cap": 1385838808543.088,
+    "volume_24h": 89564493319.37247,
+    "percent_change_24h": -8.92462336
   },
   {
     "coin": "ETH",
     "name": "Ethereum",
-    "price": 2166.7944737157263,
-    "market_cap": 261518176724.58252,
-    "volume_24h": 48490747214.37775,
-    "percent_change_24h": -1.06595271
+    "price": 2054.7616105338643,
+    "market_cap": 247996386003.7252,
+    "volume_24h": 54207039910.19022,
+    "percent_change_24h": -9.00271312
   },
   {
     "coin": "USDT",
     "name": "Tether USDt",
-    "price": 0.9980224756070006,
-    "market_cap": 185350832341.4148,
-    "volume_24h": 140067347834.0771,
-    "percent_change_24h": -0.07432638
+    "price": 0.9982694829624154,
+    "market_cap": 185394653845.85165,
+    "volume_24h": 170482018947.11807,
+    "percent_change_24h": -0.03503913
   },
   {
     "coin": "BNB",
     "name": "BNB",
-    "price": 712.810256568329,
-    "market_cap": 97198672213.79588,
-    "volume_24h": 3157963021.5910025,
-    "percent_change_24h": -5.37639331
+    "price": 676.1767419920668,
+    "market_cap": 92203310717.55751,
+    "volume_24h": 3958827417.8622046,
+    "percent_change_24h": -9.89291234
   },
   {
     "coin": "XRP",
     "name": "XRP",
-    "price": 1.542455335417459,
-    "market_cap": 93863394436.51678,
-    "volume_24h": 4245369531.8699656,
-    "percent_change_24h": -1.55705946
+    "price": 1.360517967643447,
+    "market_cap": 82879102075.63747,
+    "volume_24h": 6424441842.276711,
+    "percent_change_24h": -14.69280098
   },
   {
     "coin": "USDC",
     "name": "USDC",
-    "price": 0.9996546585019985,
-    "market_cap": 70646662818.75809,
-    "volume_24h": 20838360468.298725,
-    "percent_change_24h": -0.00811199
+    "price": 0.9997689792478172,
+    "market_cap": 70644775497.06406,
+    "volume_24h": 26367671584.277435,
+    "percent_change_24h": 0.00074736
   },
   {
     "coin": "SOL",
     "name": "Solana",
-    "price": 93.611557506464,
-    "market_cap": 53035107642.962494,
-    "volume_24h": 7163658092.471137,
-    "percent_change_24h": -4.89584518
+    "price": 88.87994418156892,
+    "market_cap": 50354389587.7579,
+    "volume_24h": 8203024267.507432,
+    "percent_change_24h": -7.84011877
   },
   {
     "coin": "TRX",
     "name": "TRON",
-    "price": 0.2839469030216994,
-    "market_cap": 26894737288.03765,
-    "volume_24h": 805231039.3829279,
-    "percent_change_24h": 0.22728248
+    "price": 0.2782954132108983,
+    "market_cap": 26359596662.64195,
+    "volume_24h": 921931288.3380723,
+    "percent_change_24h": -2.82769466
   },
   {
     "coin": "DOGE",
     "name": "Dogecoin",
-    "price": 0.10467207361000225,
-    "market_cap": 17648194476.171234,
-    "volume_24h": 1753685813.3732789,
-    "percent_change_24h": -0.60095176
+    "price": 0.09785156538040526,
+    "market_cap": 16499118709.585314,
+    "volume_24h": 2143361146.9273672,
+    "percent_change_24h": -8.99673197
   },
   {
     "coin": "BCH",
     "name": "Bitcoin Cash",
-    "price": 536.5801636520758,
-    "market_cap": 10726410183.145172,
-    "volume_24h": 601107317.6697956,
-    "percent_change_24h": 2.31620118
+    "price": 506.8240788488751,
+    "market_cap": 10131741188.015018,
+    "volume_24h": 727554932.9530697,
+    "percent_change_24h": -3.99645911
   }
 ]
